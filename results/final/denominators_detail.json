@@ -1,0 +1,20 @@
+{
+ "arxiv_docs": 1551634,
+ "arxiv_unique_ids": 1551634,
+ "pes2o_docs": 38811179,
+ "pes2o_unique_ids": 38811179,
+ "arxiv_chars": 88796977036,
+ "pes2o_chars": 267177315413,
+ "arxiv_olmo_tokens_reported": 28000000000.0,
+ "pes2o_olmo_tokens_reported": 57200000000.0,
+ "arxiv_tokens_per_char": 0.3153260497668548,
+ "pes2o_tokens_per_char": 0.21409003197588394,
+ "overlap_sample_n": 5000,
+ "overlap_sample_resolved_by_s2": 4979,
+ "overlap_sample_in_pes2o": 4372,
+ "overlap_rate": 0.8744,
+ "overlap_rate_lo": 0.8649257067339646,
+ "overlap_rate_hi": 0.8832994169390149,
+ "overlap_docs_est": 1356748.7696,
+ "mean_duplicate_pes2o_tokens": 6218.146797011711
+}

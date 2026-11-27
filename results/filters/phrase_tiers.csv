@@ -1,0 +1,26 @@
+family,phrase,rule_tier2,rule_tier3,tier1_docs,tier1_arxiv,tier1_pes2o,tier1_both,tier2_docs,tier2_arxiv,tier2_pes2o,tier2_both,tier3_docs,tier3_arxiv,tier3_pes2o,tier3_both,dev_prec_tier2,dev_kept_tier2,est_tier2,est_tier2_lo,est_tier2_hi,dev_prec_tier3,dev_kept_tier3,est_tier3,est_tier3_lo,est_tier3_hi
+behavioral_evaluations,AI alignment,ai:w1000,all,117,78,89,50,112,73,86,47,111,73,85,47,1.0,30,112.0,99.0,112.0,0.9333333333333332,30,104.0,87.0,109.0
+behavioral_evaluations,AI misalignment,ai:doc,ai:doc&safety:doc,35,16,30,11,23,14,20,11,22,14,19,11,1.0,22,23.0,20.0,23.0,1.0,22,22.0,19.0,22.0
+behavioral_evaluations,AI red teaming,all,all,10,8,8,6,10,8,8,6,9,7,8,6,1.0,16,10.0,8.0,10.0,0.8666666666666667,15,8.0,6.0,9.0
+behavioral_evaluations,AI situational awareness,ai:w1000,ai:doc5&safety:doc3,3,1,2,0,1,0,1,0,0,0,0,0,1.0,1,1.0,0.0,1.0,,0,,,
+behavioral_evaluations,model alignment,ai:doc5,ai:doc3&safety:front,891,266,791,166,197,102,162,67,45,27,22,4,1.0,10,197.0,142.0,197.0,1.0,3,45.0,20.0,45.0
+behavioral_evaluations,model deception,ai:doc,ai:front&safety:doc5,47,30,37,20,33,24,25,16,21,14,15,8,0.6956521739130435,23,23.0,16.0,28.0,0.75,12,16.0,10.0,19.0
+behavioral_evaluations,model deceptive alignment,ai:w1000,ai:doc5&safety:doc3,1,1,0,0,1,1,0,0,1,1,0,0,1.0,1,1.0,0.0,1.0,1.0,1,1.0,0.0,1.0
+behavioral_evaluations,model misalignment,ai:doc5,ai:w500&safety:front,84,46,69,31,20,17,15,12,5,1,5,1,1.0,7,20.0,13.0,20.0,1.0,2,5.0,2.0,5.0
+behavioral_evaluations,model red teaming,ai:w1000,ai:doc5&safety:doc3,1,1,1,1,1,1,1,1,1,1,1,1,1.0,2,1.0,0.0,1.0,1.0,2,1.0,0.0,1.0
+behavioral_evaluations,model scheming,ai:w1000,ai:doc5&safety:doc3,1,0,1,0,0,0,0,0,0,0,0,0,,0,,,,,0,,,
+behavioral_evaluations,model situational awareness,ai:w1000,ai:doc5&safety:doc3,3,1,3,1,2,1,2,1,1,1,1,1,1.0,3,2.0,1.0,2.0,1.0,2,1.0,0.0,1.0
+behavioral_evaluations,model steganography,ai:w1000,ai:doc5&safety:doc3,3,2,2,1,2,1,1,0,0,0,0,0,0.0,2,0.0,0.0,1.0,,0,,,
+behavioral_evaluations,specification gaming,all,ai:doc&safety:doc3,25,14,22,11,25,14,22,11,21,12,18,9,0.9666666666666668,30,24.0,21.0,25.0,0.8846153846153846,26,19.0,15.0,20.0
+control_and_oversight,AI control,all,ai:doc5&safety:w1000,244,37,238,31,169,36,163,30,24,6,23,5,0.92,25,155.0,127.0,165.0,1.0,5,24.0,14.0,24.0
+control_and_oversight,AI corrigibility,ai:w1000,ai:doc5&safety:doc3,3,1,3,1,3,1,3,1,2,1,2,1,1.0,4,3.0,2.0,3.0,1.0,3,2.0,1.0,2.0
+control_and_oversight,scalable oversight,all,ai:w1000&safety:doc,32,27,26,21,32,27,26,21,29,24,24,19,0.9666666666666668,30,31.0,27.0,32.0,0.925925925925926,27,27.0,22.0,28.0
+mechanistic_interpretability,activation patching,ai:w1000,ai:doc5&safety:doc3,1,1,1,1,1,1,1,1,1,1,1,1,1.0,2,1.0,0.0,1.0,1.0,2,1.0,0.0,1.0
+mechanistic_interpretability,feature steering,ai:doc3,none,8,5,6,3,5,5,3,3,0,0,0,0,0.875,8,4.0,3.0,5.0,,0,,,
+mechanistic_interpretability,linear probes,ai:doc5+noneg,none,6571,622,6385,436,525,424,394,293,0,0,0,0,1.0,4,525.0,268.0,525.0,,0,,,
+mechanistic_interpretability,mechanistic interpretability,ai:doc5,ai:w500&safety:doc3,90,32,75,17,61,29,47,15,30,21,20,11,0.85,20,52.0,39.0,58.0,0.9,10,27.0,18.0,29.0
+mechanistic_interpretability,sparse autoencoders,all,none,2137,536,1987,386,2101,529,1952,380,0,0,0,0,1.0,30,2101.0,1863.0,2101.0,,0,,,
+robustness_and_security,adversarial robustness,ai:doc5+cs|abstract,advml:doc,3712,2910,3068,2266,3590,2828,2941,2179,3185,2466,2597,1878,1.0,30,3590.0,3182.0,3590.0,0.96,25,3058.0,2563.0,3162.0
+robustness_and_security,model vulnerabilities,ai:doc+cs,ai:doc&safety:w1000,346,174,288,116,278,171,221,114,192,112,151,71,1.0,24,278.0,240.0,278.0,0.85,20,163.0,123.0,182.0
+robustness_and_security,prompt injection,ai:doc5+cs,none,80,32,67,19,14,12,9,7,0,0,0,0,1.0,7,14.0,9.0,14.0,,0,,,
+robustness_and_security,safety guardrails,ai:w500,all,27,3,26,2,7,2,6,1,7,1,6,0,1.0,8,7.0,5.0,7.0,0.08,25,1.0,0.0,2.0

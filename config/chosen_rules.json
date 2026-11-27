@@ -1,0 +1,161 @@
+{
+ "_default": {
+  "tier2": "ai:w1000",
+  "tier3": "ai:doc5&safety:doc3"
+ },
+ "_min_recall": 0.85,
+ "AI alignment": {
+  "tier2": "ai:w1000",
+  "tier2_source": "phrase",
+  "tier3": "all",
+  "tier3_source": "phrase"
+ },
+ "AI control": {
+  "tier2": "all",
+  "tier2_source": "phrase",
+  "tier3": "ai:doc5&safety:w1000",
+  "tier3_source": "phrase"
+ },
+ "AI corrigibility": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "AI misalignment": {
+  "tier2": "ai:doc",
+  "tier2_source": "phrase",
+  "tier3": "ai:doc&safety:doc",
+  "tier3_source": "phrase"
+ },
+ "AI red teaming": {
+  "tier2": "all",
+  "tier2_source": "phrase",
+  "tier3": "all",
+  "tier3_source": "phrase"
+ },
+ "AI situational awareness": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "activation patching": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "adversarial robustness": {
+  "tier2": "ai:doc5+cs|abstract",
+  "tier2_source": "user override",
+  "tier3": "advml:doc",
+  "tier3_source": "user override"
+ },
+ "feature steering": {
+  "tier2": "ai:doc3",
+  "tier2_source": "phrase",
+  "tier3": "none",
+  "tier3_source": "no dev positives",
+  "tier3_audit_rule": "ai:doc5&safety:doc3"
+ },
+ "linear probes": {
+  "tier2": "ai:doc5+noneg",
+  "tier2_source": "phrase",
+  "tier3": "none",
+  "tier3_source": "no dev positives",
+  "tier3_audit_rule": "ai:doc5&safety:doc3"
+ },
+ "mechanistic interpretability": {
+  "tier2": "ai:doc5",
+  "tier2_source": "phrase",
+  "tier3": "ai:w500&safety:doc3",
+  "tier3_source": "phrase"
+ },
+ "model alignment": {
+  "tier2": "ai:doc5",
+  "tier2_source": "phrase (max reachable recall)",
+  "tier3": "ai:doc3&safety:front",
+  "tier3_source": "phrase"
+ },
+ "model deception": {
+  "tier2": "ai:doc",
+  "tier2_source": "user override",
+  "tier3": "ai:front&safety:doc5",
+  "tier3_source": "phrase"
+ },
+ "model deceptive alignment": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "model misalignment": {
+  "tier2": "ai:doc5",
+  "tier2_source": "phrase",
+  "tier3": "ai:w500&safety:front",
+  "tier3_source": "phrase (few positives)"
+ },
+ "model red teaming": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "model scheming": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "model situational awareness": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "model steganography": {
+  "tier2": "ai:w1000",
+  "tier2_source": "default",
+  "tier3": "ai:doc5&safety:doc3",
+  "tier3_source": "default"
+ },
+ "model vulnerabilities": {
+  "tier2": "ai:doc+cs",
+  "tier2_source": "phrase",
+  "tier3": "ai:doc&safety:w1000",
+  "tier3_source": "phrase"
+ },
+ "prompt injection": {
+  "tier2": "ai:doc5+cs",
+  "tier2_source": "phrase",
+  "tier3": "none",
+  "tier3_source": "no dev positives",
+  "tier3_audit_rule": "ai:doc5&safety:doc3"
+ },
+ "safety guardrails": {
+  "tier2": "ai:w500",
+  "tier2_source": "phrase",
+  "tier3": "all",
+  "tier3_source": "phrase"
+ },
+ "scalable oversight": {
+  "tier2": "all",
+  "tier2_source": "user override",
+  "tier3": "ai:w1000&safety:doc",
+  "tier3_source": "phrase"
+ },
+ "sparse autoencoders": {
+  "tier2": "all",
+  "tier2_source": "phrase",
+  "tier3": "none",
+  "tier3_source": "no dev positives",
+  "tier3_audit_rule": "ai:doc5&safety:doc3"
+ },
+ "specification gaming": {
+  "tier2": "all",
+  "tier2_source": "phrase",
+  "tier3": "ai:doc&safety:doc3",
+  "tier3_source": "phrase"
+ }
+}

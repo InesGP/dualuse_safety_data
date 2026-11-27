@@ -1,0 +1,17 @@
+source,documents_millions,olmo_tokens_billions,sample_proportion,scholarly_type
+Dolma's CC,875.2,1195.5,50%,web (scholarly web pages not separable)
+Refined Web,664.0,456.4,100%,web (scholarly web pages not separable)
+StarCoder,206.6,263.8,100%,code
+C4,249.9,138.4,50%,web (scholarly web pages not separable)
+Reddit,377.4,79.9,100%,social (subreddit in metadata)
+Semantic Scholar (S2ORC & S2AG; peS2o),38.8,57.2,100%,scholarly_s2
+arXiv (RedPajama v1),1.5,28.0,100%,scholarly_arxiv
+StackExchange,29.3,19.6,100%,q&a
+Flan,52.1,16.5,100%,instructions
+CC News,22.0,14.3,100%,news
+OpenWebMath,2.9,12.6,100%,math web
+Algebraic Stack (Proof Pile II),2.8,12.6,100%,math/code (may include arXiv-derived items)
+Project Gutenberg,0.0556,5.3,100%,books
+MegaWika,3.2,4.6,100%,web cited from Wikipedia
+Wikipedia & Wikibooks,6.2,3.7,200%,encyclopedic
+TOTAL,2532.0,2308.5,,

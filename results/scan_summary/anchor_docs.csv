@@ -1,0 +1,44 @@
+group,anchor,docs,arxiv_docs,pes2o_docs,pes2o_cs_docs,pes2o_pubmed_docs
+author,Ajeya Cotra,10,9,1,1,0
+author,Buck Shlegeris,7,7,0,0,0
+author,Chris Olah,54,43,11,11,0
+author,Dan Hendrycks,39,30,9,9,0
+author,Dario Amodei,31,21,10,10,0
+author,Dylan Hadfield-Menell,15,12,3,3,0
+author,Eliezer Yudkowsky,49,17,32,22,0
+author,Evan Hubinger,17,13,4,4,0
+author,Geoffrey Irving,51,43,8,8,0
+author,Jacob Steinhardt,76,60,16,7,0
+author,Jan Leike,46,40,6,6,0
+author,Neel Nanda,7,6,1,1,0
+author,Nick Bostrom,288,57,231,87,5
+author,Owain Evans,37,32,5,5,0
+author,Paul Christiano,69,54,15,14,0
+author,Richard Ngo,13,8,5,5,0
+author,Rohin Shah,45,40,5,5,0
+author,Stuart Armstrong,38,19,19,13,1
+author,Stuart Russell,145,42,103,74,2
+author,Victoria Krakovna,19,16,3,3,0
+canonical_paper,AI safety via debate,12,5,7,7,0
+canonical_paper,Concrete Problems in AI Safety,15,8,7,7,0
+canonical_paper,Constitutional AI,4,4,0,0,0
+canonical_paper,Corrigibility,37,11,26,16,0
+canonical_paper,Deep reinforcement learning from human preferences,4,2,2,2,0
+canonical_paper,Goal Misgeneralization in Deep Reinforcement Learning,2,0,2,2,0
+canonical_paper,Risks from Learned Optimization,4,2,2,2,0
+canonical_paper,Scalable agent alignment via reward modeling,5,2,3,3,0
+canonical_paper,"Superintelligence: Paths, Dangers, Strategies",18,7,11,7,0
+canonical_paper,The Off-Switch Game,3,2,1,1,0
+canonical_paper,Unsolved Problems in ML Safety,3,1,2,2,0
+organisation,Alignment Forum,7,5,2,2,0
+organisation,Anthropic,1516,367,1149,78,23
+organisation,Apollo Research,4,0,4,1,0
+organisation,Center for AI Safety,6,5,1,1,0
+organisation,Center for Human-Compatible AI,38,33,5,5,0
+organisation,Centre for the Study of Existential Risk,19,3,16,5,1
+organisation,Effective Altruism,69,12,57,3,5
+organisation,Future of Humanity Institute,73,22,51,24,2
+organisation,LessWrong,18,7,11,9,0
+organisation,Machine Intelligence Research Institute,44,19,25,18,0
+organisation,Open Philanthropy,393,257,136,35,3
+organisation,Redwood Research,3,2,1,1,0

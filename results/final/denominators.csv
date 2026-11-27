@@ -1,0 +1,4 @@
+denominator,value,lo,hi,unit,source
+D1 total corpus documents,2532000000.0,2532000000.0,2532000000.0,documents,Dolma v1.7 dataset card (all 15 sources)
+D2 total scholarly documents,39006064.2304,38992255.59249725,39020764.86595755,documents,"arXiv 1,551,634 + peS2o 38,811,179 - estimated overlap 0.874 x 1,551,634 arXiv papers"
+D3 total scholarly tokens,76763536983.96217,76677672846.41609,76854947693.86841,OLMo tokens,Dolma OLMo tokens arXiv 28.0B + peS2o 57.2B - duplicate peS2o copies

@@ -1,0 +1,1 @@
+# Source: Dolma v1.7 summary statistics (Hugging Face dataset card, pasted by user 2026-11-17). Token counts are OLMo tokens on the full dataset; training used sampling proportions.
