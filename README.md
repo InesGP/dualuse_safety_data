@@ -1,4 +1,7 @@
-# AI-safety research in open pretraining corpora — Stage 1 (Dolma v1.7 scholarly subsets)
+# AI-safety research in open pretraining corpora 
+
+
+## Stage 1 (Dolma v1.7 scholarly subsets)
 
 Counts the **unique AI-safety papers** per concept family in Dolma v1.7's scholarly subsets
 (arXiv via RedPajama v1: 100 files, 25.8 GB gz, 1,551,634 docs; peS2o: 26 files, 106.0 GB gz,
@@ -9,7 +12,7 @@ subsets, using free tools only.
 The concept families, every filtering rule, where the keywords are, and how the denominators were
 built are documented in [results/final/README.md](results/final/README.md).
 
-## Results
+### Results
 
 Unique AI-safety papers per concept family: papers that use a family phrase (or one of its
 variants) in an AI-safety context ("tier 3" of the filtering, see
